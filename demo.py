@@ -4,6 +4,8 @@ import random
 import hashlib
 from typing import List, Dict
 
+import utils.transport
+import utils.session
 # Mock Protocol
 class Synapse:
     def __init__(self, query: str):

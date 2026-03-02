@@ -5,7 +5,6 @@ __pycache__/
 .Python
 env/
 venv/
-.env
 .ipynb_checkpoints/
 .DS_Store
 *.log
@@ -28,3 +27,5 @@ todo-for-me.txt
 # Video scripts (local only)
 deliverables/demo_video_script.md
 deliverables/pitch_video_script.md
+config.bat
+node_modules
